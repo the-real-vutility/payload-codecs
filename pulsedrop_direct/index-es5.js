@@ -77,7 +77,7 @@ function decodeUplink(input) {
   }
 
   // Digital AMI error flags
-  const errorFlags = rawBytesArray[10];
+  var errorFlags = rawBytesArray[10];
   if (errorFlags & noResponseErrorFlag) {
     result.errors.push(
       "No response from meter"

@@ -171,7 +171,7 @@ function Decode(fPort, bytes, variables) {
       // Voltdrop is reasonably capable of measuring.
       // Javascript cannot handle bit-shifts above 16 without truncation so they have been replaced by
       // equivalent multipliers. rawBytesArray[1] is above the 53-bit limit and intentionally ignored.
-      let activeEnergyAccumulation =
+      var activeEnergyAccumulation =
         ((rawBytesArray[2] & 0x1f) * Math.pow(2, 48) +
           rawBytesArray[3] * Math.pow(2, 40) +
           rawBytesArray[4] * Math.pow(2, 32) +
