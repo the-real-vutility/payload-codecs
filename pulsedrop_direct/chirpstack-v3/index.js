@@ -58,7 +58,7 @@ function Decode(fPort, bytes, variables) {
   var temperatureCelsius = temperatureCelsiusFactor * temperatureScalar - 40;
 
   // Digital AMI error flags
-  const errorFlags = rawBytesArray[10];
+  var errorFlags = rawBytesArray[10];
   if (errorFlags & noResponseErrorFlag) {
     throw new Error("No response from meter");
   }
